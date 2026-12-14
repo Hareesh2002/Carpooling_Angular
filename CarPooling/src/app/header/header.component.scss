@@ -1,0 +1,48 @@
+.user-img{
+    object-fit: cover;
+    height: 3em;
+    width: 3em;    
+    border-radius: 50%;
+}
+
+.logo{
+    height: 5em;
+}
+
+.user-name{
+    line-height: 3em;
+    margin: 0 0.5em;
+    font-weight: 500;
+}
+
+.header{
+    justify-content: space-between;
+    margin: 1em 2em;
+    align-items: center;
+    margin-right: 3em;
+    padding-left: 4em;
+    padding-right: 8em;    
+}
+
+.dropdown-menu{
+    text-align:center;
+    min-width: 0;  
+    padding: 0;  
+    border-radius: 2px;
+    border: none;
+    box-shadow: 1px 1px 6px rgba(128, 128, 128, 0.41);
+    inset: 6px 83px auto auto;
+
+    .dropdown-item{
+        margin: 0;
+        padding: 0.6em 1.9em;
+        font-size: medium;
+        color: gray;
+    }
+
+    .dropdown-item:hover, .active{
+        background-color: var(--color2);
+        color: white;
+    }
+    
+}
